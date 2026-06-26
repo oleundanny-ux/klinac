@@ -1,0 +1,61 @@
+======================================
+  DJORDJE KLINAC BOT — PYTHON
+======================================
+
+INSTALACIJA:
+------------
+1. Instaliraj Python 3.10+ (https://python.org)
+2. Raspakuj fajlove u folder
+3. Otvori terminal u tom folderu
+4. Pokreni: pip install -r requirements.txt
+5. Preimenuj ".env.example" u ".env"
+6. Upiši tvoj Discord bot token u .env:
+   DISCORD_BOT_TOKEN=tvoj_token_ovdje
+7. Pokreni bota: python bot.py
+
+HOSTING (Railway / Heroku / VPS):
+-----------------------------------
+Railway:
+  1. Idi na https://railway.app
+  2. New Project → Deploy from GitHub repo (uploaduj fajlove)
+  3. U Settings → Environment Variables dodaj:
+     DISCORD_BOT_TOKEN = tvoj_token
+  4. Start Command: python bot.py
+
+Heroku:
+  1. Dodaj Procfile sa sadržajem: worker: python bot.py
+  2. Postavi env var DISCORD_BOT_TOKEN
+
+VPS (Linux):
+  1. sudo apt install python3 python3-pip
+  2. pip3 install -r requirements.txt
+  3. Kopirati .env sa tokenom
+  4. python3 bot.py
+  (ili koristiti screen/pm2 da radi u pozadini)
+
+INTENTS (OBAVEZNO):
+--------------------
+Na Discord Developer Portalu → Bot → Privileged Gateway Intents:
+  ✅ MESSAGE CONTENT INTENT — mora biti uključeno!
+  ✅ SERVER MEMBERS INTENT — mora biti uključeno!
+
+KOMANDE:
+--------
+!citat         - Klinac citat
+!majne / !bar  - Klinac bar/majnu
+!roast @neko   - Udari roast nekom
+!pjesma        - Random Klinac pjesma
+!diskografija  - Lista svih pjesama
+!hype          - Motivacija
+!8ball [?]     - Čarobna lopta
+!server        - Info o serveru
+!pomoc         - Ova lista
+
+Bot automatski:
+ → Šalje poruke svakih 25 min
+ → Šalje citate/pjesme svakih 45 min
+ → Reaguje na @mention
+ → Reaguje na ključne riječi (muzika, rap, itd.)
+ → Pozdravlja nove članove
+
+======================================
